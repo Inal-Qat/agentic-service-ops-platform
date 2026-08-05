@@ -1,0 +1,15 @@
+services:
+  service-ops-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: service-ops-api
+    ports:
+      - "8000:8000"
+    environment:
+      APP_NAME: "Agentic Service Operations Automation Platform"
+      DATABASE_URL: "sqlite:////app/data/service_ops.db"
+      LOG_LEVEL: "INFO"
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped

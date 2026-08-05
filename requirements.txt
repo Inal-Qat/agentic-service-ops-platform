@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+python-dotenv
+langchain
+langgraph
+groq
+httpx
+structlog
+prometheus-client
+pytest
+alembic
+psycopg2-binary
+email-validator

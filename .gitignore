@@ -1,0 +1,51 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# =====================
+# Environments & secrets
+# =====================
+.env
+.env.local
+.env.prod
+.env.test
+venv/
+.venv/
+.conda/
+
+# Keep example env file
+!.env.example
+
+# =====================
+# Local database / Docker volume data
+# =====================
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# =====================
+# OS / Editor files
+# =====================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =====================
+# Logs & temp files
+# =====================
+*.log
+*.tmp
+*.bak
