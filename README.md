@@ -512,3 +512,7 @@ production-style project organization
 ```
 
 The goal is to show how AI-assisted automation can be integrated into a reliable backend system instead of being treated as a standalone prompt or chatbot.
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
